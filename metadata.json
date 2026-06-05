@@ -1,0 +1,6 @@
+{
+  "name": "AI Model Compatibility Checker",
+  "description": "An interactive utility to check which open weights and cloud AI models from the AI Model Directory are compatible with your device hardware, system RAM, and WebGPU setup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
