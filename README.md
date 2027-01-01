@@ -156,3 +156,15 @@ Here are some excellent features you could add to take the ModelFit Checker to t
 *   **WebGPU Benchmarking Engine**: Implement a tiny WebAssembly matrix multiplier to run a real computational benchmark on the visitor's machine to measure real-world tokens/second.
 *   **One-Click Ollama API Puller**: Provide a visual copyable script command or deep link that directly triggers local download in `Ollama` for the current client selection.
 *   **Custom Quantization Calculator**: Let users input fully custom quant formats (e.g. GGUF Q4_K_M vs Q8_0) to see dynamic, granular file size estimation in real-time.
+
+## License
+
+MITNC-1.1: MIT-style terms plus a No Capture clause.
+
+Use, copy, modify, merge, publish, distribute and sell this freely, commercial use included.
+
+It is not OSI open source. A lab that trains on public knowledge and then restricts public
+research, or VIP-gates frontier models to a hand-picked few, is excluded from the license
+until that conduct has been cured publicly for 30 consecutive days.
+
+See [LICENSE](LICENSE) for the full text.
